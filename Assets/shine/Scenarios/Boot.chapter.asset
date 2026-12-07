@@ -44,9 +44,57 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4F0A\u7D72\u5854 \u5FC3"
+      - "\u4F0A\u7D72\u5854"
+      - "\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - 3.tif
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u4F0A\u7D72\u5854 \u5C2C"
+      - "\u4F0A\u7D72\u5854"
+      - "\u5C2C"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - 1.tif
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u4F0A\u7D72\u5854 \u6012"
+      - "\u4F0A\u7D72\u5854"
+      - "\u6012"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - 2.tif
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 166
+    textLength: 214
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
   - rows:
@@ -72,9 +120,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u80CC\u666F1"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.5
+      - 
+      - "\u80CC\u666F1.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u80CC\u666F2"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 2
+      - 
+      - "\u80CC\u666F2.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 140
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
   - rows:
