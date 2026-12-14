@@ -30969,7 +30969,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   prevView: {fileID: 0}
-  bgm: {fileID: 0}
+  bgm: {fileID: 8300000, guid: aba02543e1e9b124da993a4e2630d31e, type: 3}
   introTime: 0
   fadeInTime: 0
   isStopBgmIfNoneBgm: 0

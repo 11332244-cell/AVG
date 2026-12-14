@@ -150,9 +150,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - Event/bull
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Texture
     type: 1
-    textLength: 140
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
   - rows:
@@ -362,9 +377,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - Bgm
+      - Bgm
+      - Bgm
+      - tell me.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 57
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
   - rows:
