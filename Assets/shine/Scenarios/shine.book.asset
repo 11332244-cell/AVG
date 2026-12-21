@@ -151,13 +151,206 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u662F\u5929\u4E4B\u516C\u725B!"
+      - "\u662F<color=#FF0000>\u5929\u4E4B\u516C\u725B!<color>"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - Character
+      - "\u5409\u6C57"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5929\u4E4B\u516C\u725B\u662F\u8AF8\u795E\u5011\u98FC\u990A\u7684\u5F37\u5927\u602A\u7378!\u600E\u9EBC\u8FA6!"
+      - 
+      - "1\u5929\u4E4B\u516C\u725B\u662F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - Bg
+      - "\u80CC\u666F1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - Selection
+      - '*StoryA'
+      - 
+      - "\u4E2D"
+      - 
+      - 
+      - 
+      - 
+      - "\u8DDF\u7260\u62DA\u4E86"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - Selection
+      - '*StoryB'
+      - 
+      - "\u4E2D"
+      - 
+      - 
+      - 
+      - 
+      - "\u5FEB\u9003\u963F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - '*StoryA'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - 
+      - "\u5409\u614C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u559D\u963F!!\u8DDF\u7260\u62DA\u4E86!!!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings:
+      - Shake
+      - Camera
+      - 'time=5
+
+
+        x=30
+
+
+        y=30'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 19
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
+      - '*StoryB'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 21
+      debugIndex: 21
+      strings:
+      - 
+      - "\u5409\u614C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5FEB!!\u5FEB\u9003\u963F!!!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 22
+      debugIndex: 22
+      strings:
+      - Shake
+      - Camera
+      - 'time=5
+
+
+        x=30
+
+
+        y=30'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 23
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
+      strings:
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 25
+      debugIndex: 25
+      strings:
+      - FadeOut
+      - '#8F4586'
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 26
+      debugIndex: 26
+      strings:
+      - FadeIn
+      - black
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 27
+      strings:
+      - 
+      - "\u4F0A\u7D72\u5854 \u6012"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54FC\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 208
+    textLength: 478
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
     entityIndexTbl: 
@@ -239,9 +432,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u5409\u6C57"
+      - "\u5409\u723E\u52A0\u7F8E\u4EC0&\u6069\u742A\u7763"
+      - "\u6C57"
+      - 
+      - 
+      - 
+      - 
+      - .25
+      - 
+      - 4.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u5409\u614C"
+      - "\u5409\u723E\u52A0\u7F8E\u4EC0&\u6069\u742A\u7763"
+      - "\u614C"
+      - 
+      - 
+      - 
+      - 
+      - .25
+      - 
+      - 5.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Character
     type: 1
-    textLength: 214
+    textLength: 254
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
   - rows:
@@ -781,12 +1006,205 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u662F\u5929\u4E4B\u516C\u725B!"
+      - "\u662F<color=#FF0000>\u5929\u4E4B\u516C\u725B!<color>"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - Character
+      - "\u5409\u6C57"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5929\u4E4B\u516C\u725B\u662F\u8AF8\u795E\u5011\u98FC\u990A\u7684\u5F37\u5927\u602A\u7378!\u600E\u9EBC\u8FA6!"
+      - 
+      - "1\u5929\u4E4B\u516C\u725B\u662F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - Bg
+      - "\u80CC\u666F1"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - Selection
+      - '*StoryA'
+      - 
+      - "\u4E2D"
+      - 
+      - 
+      - 
+      - 
+      - "\u8DDF\u7260\u62DA\u4E86"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 15
+      debugIndex: 15
+      strings:
+      - Selection
+      - '*StoryB'
+      - 
+      - "\u4E2D"
+      - 
+      - 
+      - 
+      - 
+      - "\u5FEB\u9003\u963F"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 16
+      debugIndex: 16
+      strings:
+      - '*StoryA'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 17
+      debugIndex: 17
+      strings:
+      - 
+      - "\u5409\u614C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u559D\u963F!!\u8DDF\u7260\u62DA\u4E86!!!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 18
+      debugIndex: 18
+      strings:
+      - Shake
+      - Camera
+      - 'time=5
+
+
+        x=30
+
+
+        y=30'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 19
+      debugIndex: 19
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 20
+      debugIndex: 20
+      strings:
+      - '*StoryB'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 21
+      debugIndex: 21
+      strings:
+      - 
+      - "\u5409\u614C"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u5FEB!!\u5FEB\u9003\u963F!!!"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 22
+      debugIndex: 22
+      strings:
+      - Shake
+      - Camera
+      - 'time=5
+
+
+        x=30
+
+
+        y=30'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 23
+      debugIndex: 23
+      strings:
+      - Jump
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 24
+      debugIndex: 24
+      strings:
+      - '*StoryEnd'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 25
+      debugIndex: 25
+      strings:
+      - FadeOut
+      - '#8F4586'
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 26
+      debugIndex: 26
+      strings:
+      - FadeIn
+      - black
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 27
+      debugIndex: 27
+      strings:
+      - 
+      - "\u4F0A\u7D72\u5854 \u6012"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u54FC\u2026"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/shine/Scenarios/shine.xls:Start
     type: 1
-    textLength: 208
+    textLength: 478
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: eabc41e4ed9ed714a8b629bc2cceaf76, type: 3}
